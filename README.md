@@ -5,8 +5,8 @@ A fully responsive modern website template built with HTML and CSS, featuring el
 Note: This project was built following a tutorial as part of learning and practicing front-end development skills.
 
 ## Demo
-
-(https://reham-shendy.github.io/Responsive_Website-HTML-CSS-only-/)
+live Demo :
+https://reham-shendy.github.io/Responsive_Website-HTML-CSS-only-/
 
 ## Features
 
