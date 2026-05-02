@@ -6,7 +6,7 @@ Note: This project was built following a tutorial as part of learning and practi
 
 ## Demo
 
-[Live Demo](#) [(https://reham-shendy.github.io/Responsive_Website-HTML-CSS-only-/)]
+(https://reham-shendy.github.io/Responsive_Website-HTML-CSS-only-/)
 
 ## Features
 
